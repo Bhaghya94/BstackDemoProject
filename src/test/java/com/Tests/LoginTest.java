@@ -1,6 +1,5 @@
 package com.Tests;
 
-import org.openqa.selenium.By;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
@@ -30,7 +29,7 @@ public class LoginTest extends BaseTest{
 	  
 	  login.emptyUsernameLogin();
 	  
-	  // Validate still on signin page
+	  // Validate Signin page url
 	  Assert.assertTrue(driver.getCurrentUrl().contains("signin"),
 	            "User should not login with empty username");
 	  
@@ -38,7 +37,7 @@ public class LoginTest extends BaseTest{
 
 	  login.emptyPasswordLogin();
 
-	  // Validate still on signin page
+	  // Validate Signin page url
 	  Assert.assertTrue(driver.getCurrentUrl().contains("signin"),
 	            "User should not login with empty password");
 

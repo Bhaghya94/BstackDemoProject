@@ -1,7 +1,5 @@
 package com.Tests;
 
-import static org.testng.Assert.assertFalse;
-
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
@@ -47,6 +45,7 @@ public class CheckoutTest extends BaseTest{
 	  CheckoutPage checkout = new CheckoutPage(driver);
 	  
 	  checkout.clickContinueShopping();
+	  
 	  Assert.assertFalse(driver.getCurrentUrl().contains("checkout"));
 	  System.out.println("Test Pass!!! Order cannot be placed without items");
   }

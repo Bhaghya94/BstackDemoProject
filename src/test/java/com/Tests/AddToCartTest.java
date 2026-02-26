@@ -23,7 +23,7 @@ public class AddToCartTest extends BaseTest{
 	  
 	  product.addFirstProductToCart();
 
-	  String cartCount = product.getCartCount();
+	  String cartCount = cart.getCartCount();
 	  Assert.assertEquals(cartCount, "1");
 
 	  System.out.println("Test Pass!!! Single item added successfully");
@@ -38,11 +38,13 @@ public class AddToCartTest extends BaseTest{
 	  login.clickSignIn();
 	  
 	  login.validLogin();
+	  
+	  CartPage cart = new CartPage(driver);
 
 	  ProductPage product = new ProductPage(driver);
 	  product.addMultipleProducts();
 
-	  String cartCount = product.getCartCount();
+	  String cartCount = cart.getCartCount();
 	  Assert.assertEquals(cartCount, "2");
 
 	  System.out.println("Test Pass!!! Multiple items added successfully");
@@ -60,9 +62,11 @@ public class AddToCartTest extends BaseTest{
 
 	  ProductPage product = new ProductPage(driver);
 	  product.addMultipleProducts();
-	  product.removeProduct();
+	  
+	  CartPage cart = new CartPage(driver);
+	  cart.removeProduct();
 
-	  String cartCount = product.getCartCount();
+	  String cartCount = cart.getCartCount();
 	  Assert.assertEquals(cartCount, "1");
 
 	  System.out.println("Test Pass!!! Item removed successfully");

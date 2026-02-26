@@ -15,7 +15,7 @@ public class BaseTest {
 	@BeforeMethod(alwaysRun=true)
 	public void initDriver() {
 		
-		driver = WebDriverFactory.getDriver();
+		driver = WebDriverFactory.getDriver("chrome");
 	    driver.manage().window().maximize();
 	    driver.get("https://bstackdemo.com/");
 	}

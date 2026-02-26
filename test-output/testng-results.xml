@@ -2,112 +2,112 @@
 <testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-02-25T01:55:43 IST" name="Bstackdemo Suite" finished-at="2026-02-25T01:56:52 IST" duration-ms="68535">
+  <suite started-at="2026-02-26T13:31:53 IST" name="Bstackdemo Suite" finished-at="2026-02-26T13:45:05 IST" duration-ms="791786">
     <groups>
     </groups>
-    <test started-at="2026-02-25T01:55:43 IST" name="Login Tests" finished-at="2026-02-25T01:56:06 IST" duration-ms="22487">
+    <test started-at="2026-02-26T13:31:53 IST" name="Login Tests" finished-at="2026-02-26T13:36:52 IST" duration-ms="298750">
       <class name="com.Tests.LoginTest">
-        <test-method is-config="true" signature="initDriver()[pri:0, instance:com.Tests.LoginTest@49b2a47d]" started-at="2026-02-25T01:55:43 IST" name="initDriver" finished-at="2026-02-25T01:55:50 IST" duration-ms="6527" status="PASS">
+        <test-method is-config="true" signature="initDriver()[pri:0, instance:com.Tests.LoginTest@49b2a47d]" started-at="2026-02-26T13:31:53 IST" name="initDriver" finished-at="2026-02-26T13:33:29 IST" duration-ms="95547" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initDriver -->
-        <test-method signature="TC_01_ValidLogin()[pri:0, instance:com.Tests.LoginTest@49b2a47d]" started-at="2026-02-25T01:55:50 IST" name="TC_01_ValidLogin" finished-at="2026-02-25T01:55:51 IST" duration-ms="1253" status="PASS">
+        <test-method signature="TC_01_ValidLogin()[pri:0, instance:com.Tests.LoginTest@49b2a47d]" started-at="2026-02-26T13:33:29 IST" name="TC_01_ValidLogin" finished-at="2026-02-26T13:33:31 IST" duration-ms="2259" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- TC_01_ValidLogin -->
-        <test-method is-config="true" signature="closeDriver()[pri:0, instance:com.Tests.LoginTest@49b2a47d]" started-at="2026-02-25T01:55:51 IST" name="closeDriver" finished-at="2026-02-25T01:55:51 IST" duration-ms="208" status="PASS">
+        <test-method is-config="true" signature="closeDriver()[pri:0, instance:com.Tests.LoginTest@49b2a47d]" started-at="2026-02-26T13:33:31 IST" name="closeDriver" finished-at="2026-02-26T13:33:32 IST" duration-ms="402" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeDriver -->
-        <test-method is-config="true" signature="initDriver()[pri:0, instance:com.Tests.LoginTest@49b2a47d]" started-at="2026-02-25T01:55:51 IST" name="initDriver" finished-at="2026-02-25T01:55:57 IST" duration-ms="5716" status="PASS">
+        <test-method is-config="true" signature="initDriver()[pri:0, instance:com.Tests.LoginTest@49b2a47d]" started-at="2026-02-26T13:33:32 IST" name="initDriver" finished-at="2026-02-26T13:35:01 IST" duration-ms="89095" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initDriver -->
-        <test-method signature="TC_02_InvalidLogin()[pri:0, instance:com.Tests.LoginTest@49b2a47d]" started-at="2026-02-25T01:55:57 IST" name="TC_02_InvalidLogin" finished-at="2026-02-25T01:55:58 IST" duration-ms="1302" status="PASS">
+        <test-method signature="TC_02_InvalidLogin()[pri:0, instance:com.Tests.LoginTest@49b2a47d]" started-at="2026-02-26T13:35:01 IST" name="TC_02_InvalidLogin" finished-at="2026-02-26T13:35:04 IST" duration-ms="2779" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- TC_02_InvalidLogin -->
-        <test-method is-config="true" signature="closeDriver()[pri:0, instance:com.Tests.LoginTest@49b2a47d]" started-at="2026-02-25T01:55:58 IST" name="closeDriver" finished-at="2026-02-25T01:55:58 IST" duration-ms="174" status="PASS">
+        <test-method is-config="true" signature="closeDriver()[pri:0, instance:com.Tests.LoginTest@49b2a47d]" started-at="2026-02-26T13:35:04 IST" name="closeDriver" finished-at="2026-02-26T13:35:04 IST" duration-ms="574" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeDriver -->
-        <test-method is-config="true" signature="initDriver()[pri:0, instance:com.Tests.LoginTest@49b2a47d]" started-at="2026-02-25T01:55:58 IST" name="initDriver" finished-at="2026-02-25T01:56:04 IST" duration-ms="6206" status="PASS">
+        <test-method is-config="true" signature="initDriver()[pri:0, instance:com.Tests.LoginTest@49b2a47d]" started-at="2026-02-26T13:35:04 IST" name="initDriver" finished-at="2026-02-26T13:36:50 IST" duration-ms="106102" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initDriver -->
-        <test-method signature="TC_03_EmptyLogin()[pri:0, instance:com.Tests.LoginTest@49b2a47d]" started-at="2026-02-25T01:56:04 IST" name="TC_03_EmptyLogin" finished-at="2026-02-25T01:56:05 IST" duration-ms="855" status="PASS">
+        <test-method signature="TC_03_EmptyLogin()[pri:0, instance:com.Tests.LoginTest@49b2a47d]" started-at="2026-02-26T13:36:50 IST" name="TC_03_EmptyLogin" finished-at="2026-02-26T13:36:52 IST" duration-ms="1498" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- TC_03_EmptyLogin -->
-        <test-method is-config="true" signature="closeDriver()[pri:0, instance:com.Tests.LoginTest@49b2a47d]" started-at="2026-02-25T01:56:05 IST" name="closeDriver" finished-at="2026-02-25T01:56:06 IST" duration-ms="186" status="PASS">
+        <test-method is-config="true" signature="closeDriver()[pri:0, instance:com.Tests.LoginTest@49b2a47d]" started-at="2026-02-26T13:36:52 IST" name="closeDriver" finished-at="2026-02-26T13:36:52 IST" duration-ms="370" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeDriver -->
       </class> <!-- com.Tests.LoginTest -->
     </test> <!-- Login Tests -->
-    <test started-at="2026-02-25T01:56:06 IST" name="Cart Tests" finished-at="2026-02-25T01:56:32 IST" duration-ms="26267">
+    <test started-at="2026-02-26T13:36:53 IST" name="Cart Tests" finished-at="2026-02-26T13:41:42 IST" duration-ms="288660">
       <class name="com.Tests.AddToCartTest">
-        <test-method is-config="true" signature="initDriver()[pri:0, instance:com.Tests.AddToCartTest@5e17553a]" started-at="2026-02-25T01:56:06 IST" name="initDriver" finished-at="2026-02-25T01:56:11 IST" duration-ms="5581" status="PASS">
+        <test-method is-config="true" signature="initDriver()[pri:0, instance:com.Tests.AddToCartTest@5e17553a]" started-at="2026-02-26T13:36:53 IST" name="initDriver" finished-at="2026-02-26T13:39:08 IST" duration-ms="134901" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initDriver -->
-        <test-method signature="TC_04_addSingleItem()[pri:0, instance:com.Tests.AddToCartTest@5e17553a]" started-at="2026-02-25T01:56:11 IST" name="TC_04_addSingleItem" finished-at="2026-02-25T01:56:14 IST" duration-ms="2480" status="PASS">
+        <test-method signature="TC_04_addSingleItem()[pri:0, instance:com.Tests.AddToCartTest@5e17553a]" started-at="2026-02-26T13:39:08 IST" name="TC_04_addSingleItem" finished-at="2026-02-26T13:39:12 IST" duration-ms="4451" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- TC_04_addSingleItem -->
-        <test-method is-config="true" signature="closeDriver()[pri:0, instance:com.Tests.AddToCartTest@5e17553a]" started-at="2026-02-25T01:56:14 IST" name="closeDriver" finished-at="2026-02-25T01:56:14 IST" duration-ms="349" status="PASS">
+        <test-method is-config="true" signature="closeDriver()[pri:0, instance:com.Tests.AddToCartTest@5e17553a]" started-at="2026-02-26T13:39:12 IST" name="closeDriver" finished-at="2026-02-26T13:39:13 IST" duration-ms="356" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeDriver -->
-        <test-method is-config="true" signature="initDriver()[pri:0, instance:com.Tests.AddToCartTest@5e17553a]" started-at="2026-02-25T01:56:14 IST" name="initDriver" finished-at="2026-02-25T01:56:20 IST" duration-ms="5814" status="PASS">
+        <test-method is-config="true" signature="initDriver()[pri:0, instance:com.Tests.AddToCartTest@5e17553a]" started-at="2026-02-26T13:39:13 IST" name="initDriver" finished-at="2026-02-26T13:40:16 IST" duration-ms="62857" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initDriver -->
-        <test-method signature="TC_05_addMultipleItems()[pri:0, instance:com.Tests.AddToCartTest@5e17553a]" started-at="2026-02-25T01:56:20 IST" name="TC_05_addMultipleItems" finished-at="2026-02-25T01:56:23 IST" duration-ms="2522" status="PASS">
+        <test-method signature="TC_05_addMultipleItems()[pri:0, instance:com.Tests.AddToCartTest@5e17553a]" started-at="2026-02-26T13:40:16 IST" name="TC_05_addMultipleItems" finished-at="2026-02-26T13:40:20 IST" duration-ms="4638" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- TC_05_addMultipleItems -->
-        <test-method is-config="true" signature="closeDriver()[pri:0, instance:com.Tests.AddToCartTest@5e17553a]" started-at="2026-02-25T01:56:23 IST" name="closeDriver" finished-at="2026-02-25T01:56:23 IST" duration-ms="273" status="PASS">
+        <test-method is-config="true" signature="closeDriver()[pri:0, instance:com.Tests.AddToCartTest@5e17553a]" started-at="2026-02-26T13:40:20 IST" name="closeDriver" finished-at="2026-02-26T13:40:21 IST" duration-ms="405" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeDriver -->
-        <test-method is-config="true" signature="initDriver()[pri:0, instance:com.Tests.AddToCartTest@5e17553a]" started-at="2026-02-25T01:56:23 IST" name="initDriver" finished-at="2026-02-25T01:56:29 IST" duration-ms="6084" status="PASS">
+        <test-method is-config="true" signature="initDriver()[pri:0, instance:com.Tests.AddToCartTest@5e17553a]" started-at="2026-02-26T13:40:21 IST" name="initDriver" finished-at="2026-02-26T13:41:36 IST" duration-ms="75136" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initDriver -->
-        <test-method signature="TC_06_removeItem()[pri:0, instance:com.Tests.AddToCartTest@5e17553a]" started-at="2026-02-25T01:56:29 IST" name="TC_06_removeItem" finished-at="2026-02-25T01:56:32 IST" duration-ms="2672" status="PASS">
+        <test-method signature="TC_06_removeItem()[pri:0, instance:com.Tests.AddToCartTest@5e17553a]" started-at="2026-02-26T13:41:36 IST" name="TC_06_removeItem" finished-at="2026-02-26T13:41:41 IST" duration-ms="5633" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- TC_06_removeItem -->
-        <test-method is-config="true" signature="closeDriver()[pri:0, instance:com.Tests.AddToCartTest@5e17553a]" started-at="2026-02-25T01:56:32 IST" name="closeDriver" finished-at="2026-02-25T01:56:32 IST" duration-ms="483" status="PASS">
+        <test-method is-config="true" signature="closeDriver()[pri:0, instance:com.Tests.AddToCartTest@5e17553a]" started-at="2026-02-26T13:41:41 IST" name="closeDriver" finished-at="2026-02-26T13:41:42 IST" duration-ms="255" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeDriver -->
       </class> <!-- com.Tests.AddToCartTest -->
     </test> <!-- Cart Tests -->
-    <test started-at="2026-02-25T01:56:32 IST" name="Checkout Tests" finished-at="2026-02-25T01:56:52 IST" duration-ms="19353">
+    <test started-at="2026-02-26T13:41:42 IST" name="Checkout Tests" finished-at="2026-02-26T13:45:05 IST" duration-ms="203520">
       <class name="com.Tests.CheckoutTest">
-        <test-method is-config="true" signature="initDriver()[pri:0, instance:com.Tests.CheckoutTest@27912e3]" started-at="2026-02-25T01:56:32 IST" name="initDriver" finished-at="2026-02-25T01:56:38 IST" duration-ms="5898" status="PASS">
+        <test-method is-config="true" signature="initDriver()[pri:0, instance:com.Tests.CheckoutTest@27912e3]" started-at="2026-02-26T13:41:42 IST" name="initDriver" finished-at="2026-02-26T13:43:12 IST" duration-ms="90372" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initDriver -->
-        <test-method signature="TC_07_Valid_Placeorder()[pri:0, instance:com.Tests.CheckoutTest@27912e3]" started-at="2026-02-25T01:56:38 IST" name="TC_07_Valid_Placeorder" finished-at="2026-02-25T01:56:43 IST" duration-ms="4971" status="PASS">
+        <test-method signature="TC_07_Valid_Placeorder()[pri:0, instance:com.Tests.CheckoutTest@27912e3]" started-at="2026-02-26T13:43:12 IST" name="TC_07_Valid_Placeorder" finished-at="2026-02-26T13:43:31 IST" duration-ms="18515" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- TC_07_Valid_Placeorder -->
-        <test-method is-config="true" signature="closeDriver()[pri:0, instance:com.Tests.CheckoutTest@27912e3]" started-at="2026-02-25T01:56:43 IST" name="closeDriver" finished-at="2026-02-25T01:56:43 IST" duration-ms="197" status="PASS">
+        <test-method is-config="true" signature="closeDriver()[pri:0, instance:com.Tests.CheckoutTest@27912e3]" started-at="2026-02-26T13:43:31 IST" name="closeDriver" finished-at="2026-02-26T13:43:31 IST" duration-ms="342" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeDriver -->
-        <test-method is-config="true" signature="initDriver()[pri:0, instance:com.Tests.CheckoutTest@27912e3]" started-at="2026-02-25T01:56:43 IST" name="initDriver" finished-at="2026-02-25T01:56:49 IST" duration-ms="6007" status="PASS">
+        <test-method is-config="true" signature="initDriver()[pri:0, instance:com.Tests.CheckoutTest@27912e3]" started-at="2026-02-26T13:43:31 IST" name="initDriver" finished-at="2026-02-26T13:45:01 IST" duration-ms="90111" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initDriver -->
-        <test-method signature="TC_08_PlaceOrder_WithoutItems()[pri:0, instance:com.Tests.CheckoutTest@27912e3]" started-at="2026-02-25T01:56:49 IST" name="TC_08_PlaceOrder_WithoutItems" finished-at="2026-02-25T01:56:51 IST" duration-ms="1793" status="PASS">
+        <test-method signature="TC_08_PlaceOrder_WithoutItems()[pri:0, instance:com.Tests.CheckoutTest@27912e3]" started-at="2026-02-26T13:45:01 IST" name="TC_08_PlaceOrder_WithoutItems" finished-at="2026-02-26T13:45:05 IST" duration-ms="3883" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- TC_08_PlaceOrder_WithoutItems -->
-        <test-method is-config="true" signature="closeDriver()[pri:0, instance:com.Tests.CheckoutTest@27912e3]" started-at="2026-02-25T01:56:51 IST" name="closeDriver" finished-at="2026-02-25T01:56:52 IST" duration-ms="482" status="PASS">
+        <test-method is-config="true" signature="closeDriver()[pri:0, instance:com.Tests.CheckoutTest@27912e3]" started-at="2026-02-26T13:45:05 IST" name="closeDriver" finished-at="2026-02-26T13:45:05 IST" duration-ms="287" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeDriver -->
